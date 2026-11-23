@@ -1,0 +1,25 @@
+{
+  "generatedAt": "2026-11-23T20:56:43.195Z",
+  "period": {
+    "since": "2026-11-16T20:56:41.879Z",
+    "until": "2026-11-23T20:56:43.195Z"
+  },
+  "doraMetrics": {
+    "leadTimeForChanges": {
+      "hours": 0,
+      "prCount": 0
+    },
+    "deploymentFrequency": {
+      "weeklyDeployments": 0
+    },
+    "meanTimeToRecovery": {
+      "hours": 0,
+      "incidentCount": 0
+    },
+    "changeFailureRate": {
+      "percentage": "0.00",
+      "totalRuns": 0,
+      "failedRuns": 0
+    }
+  }
+}
